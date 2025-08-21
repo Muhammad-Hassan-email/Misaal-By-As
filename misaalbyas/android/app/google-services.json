@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "975270616995",
+    "project_id": "misaalbyas-adbcc",
+    "storage_bucket": "misaalbyas-adbcc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:975270616995:android:75b60033bd6fa3d7a38416",
+        "android_client_info": {
+          "package_name": "com.bd.misaalbyas"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "975270616995-83ma8gkt90c4tjq702i6avhe5d5uoo4m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bd.misaalbyas",
+            "certificate_hash": "d4499bea95a95be578cb0eba0bde02222b6f1f93"
+          }
+        },
+        {
+          "client_id": "975270616995-ff3dmprl7r0ppar7aegtn00i1snrghmr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bd.misaalbyas",
+            "certificate_hash": "287add7b67d5e606e628f3b97823e13309b47390"
+          }
+        },
+        {
+          "client_id": "975270616995-hgoe7slc54kuidc8cq5vtovunvu9l4h6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bd.misaalbyas",
+            "certificate_hash": "4ebaad3aea5479e4d83970af6be112f2e24df0af"
+          }
+        },
+        {
+          "client_id": "975270616995-lbrsms4khvucvk79i26a4j8ppbk6pi5l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJx3kMUNi_Y0Vkyvaq_G_mk9KJO6aU46s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "975270616995-lbrsms4khvucvk79i26a4j8ppbk6pi5l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
